@@ -58,7 +58,7 @@ def write_default_clean_config() -> Dict[str, Any]:
         "content": "@everyone - discord invite",
         "embeds": [
             {
-                "description": "ㅤㅤㅤㅤㅤㅤㅤyour server has been clean by **krysten**\nㅤㅤㅤㅤㅤㅤㅤㅤto **retrieve your server** join [here](https://discohook.app/discord)",
+                "description": "ㅤㅤㅤㅤㅤㅤㅤyour server has been clean by **nukers territory**\nㅤㅤㅤㅤㅤㅤㅤㅤto **retrieve your server** join [here](https://discohook.app/discord)",
                 "color": 3225146,
                 "footer": {
                     "text": "krysten bot ; zSpoofing",
