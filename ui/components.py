@@ -6,12 +6,12 @@ from rich.console import Group
 from .styles import glow_style, glow_text, bar_fill
 
 ASCII = r"""
-    __ __                 __           
-   / //_/_______  _______/ /____  ____ 
-  / ,<  / ___/ / / / ___/ __/ _ \/ __ \
- / /| |/ /  / /_/ (__  ) /_/  __/ / / /
-/_/ |_/_/   \__, /____/\__/\___/_/ /_/ 
-           /____/                      
+ _  _ _   _ _  _____ ___ ___  
+| \| | | | | |/ / __| _ \ __| 
+| .` | |_| | ' <| _||   /__ \ 
+|_|\_|\___/|_|\_\___|_|_\___/ 
+        TERRITORY  || By Rcx
+
 """.strip("\n")
 
 def glow_ascii(block):
